@@ -29,4 +29,6 @@ HND/ND in Electrical/Electronic Engineering (Delta State Polytechnic, Ogwashi-Uk
 
 ## Currently building
 
-Portfolio projects in AI evaluation tooling, dataset quality checks and Nigerian Pidgin language resources.
+- [ai-evaluation-toolkit](https://github.com/Iamopiti/ai-evaluation-toolkit) — rubric-based AI response scoring and annotation dataset quality checks (Python, no dependencies).
+
+More portfolio projects in dataset quality and Nigerian Pidgin language resources are on the way.
