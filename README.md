@@ -6,7 +6,7 @@ Based in Ughelli, Nigeria. I evaluate AI-generated responses against structured 
 
 ## Experience
 
-- **Mercor** — Generalist AI Evaluator (Mar–Jul 2026): rubric-based evaluation of AI responses for accuracy, tone and factual correctness; error flagging, rewriting and primary-source verification.
+- **Mercor** — Generalist AI Evaluator (May–Jul 2026): rubric-based evaluation of AI responses for accuracy, tone and factual correctness; error flagging, rewriting and primary-source verification.
 - **Remotask** — Image & Text Annotation (Dec 2024–present): labelling and validating datasets for accuracy and consistency.
 - **Appen (CrowdGen)** — AI Data Contributor & Voice Recorder (Nov 2024–Jun 2026): voice samples and audio/text data validation.
 
@@ -32,3 +32,7 @@ HND/ND in Electrical/Electronic Engineering (Delta State Polytechnic, Ogwashi-Uk
 - [ai-evaluation-toolkit](https://github.com/Iamopiti/ai-evaluation-toolkit) — rubric-based AI response scoring and annotation dataset quality checks (Python, no dependencies).
 
 More portfolio projects in dataset quality and Nigerian Pidgin language resources are on the way.
+
+## Connect
+
+- LinkedIn: https://www.linkedin.com/in/oghenenyore-opiti-23a943455
